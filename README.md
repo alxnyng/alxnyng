@@ -19,4 +19,4 @@ I build tools that solve real problems. Currently a CS student || learning AI en
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/alexnyanteng/) · [YouTube](https://youtube.com/@mrwhocancode) · [GitHub](https://github.com/mrwhocancode)
+[LinkedIn](https://linkedin.com/in/alexnyanteng/) · [YouTube](https://youtube.com/@alexnyangteng) · [GitHub](https://github.com/mrwhocancode)
